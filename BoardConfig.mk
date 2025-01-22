@@ -11,5 +11,9 @@ include device/anbernic/sg6275p-common/BoardConfigCommon.mk
 # Display
 TARGET_SCREEN_DENSITY := 240
 
+# Properties
+DEVICE_PROPERTIES_PATH := $(DEVICE_PATH)/properties
+TARGET_VENDOR_PROP += $(DEVICE_PROPERTIES_PATH)/vendor.prop
+
 # Include the proprietary files BoardConfig.
 include vendor/anbernic/RGDDS/BoardConfigVendor.mk
