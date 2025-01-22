@@ -8,5 +8,9 @@ DEVICE_PATH := device/anbernic/RGDDS
 # Include the common OEM chipset BoardConfig.
 include device/anbernic/sg6275p-common/BoardConfigCommon.mk
 
+# Properties
+DEVICE_PROPERTIES_PATH := $(DEVICE_PATH)/properties
+TARGET_VENDOR_PROP += $(DEVICE_PROPERTIES_PATH)/vendor.prop
+
 # Include the proprietary files BoardConfig.
 include vendor/anbernic/RGDDS/BoardConfigVendor.mk
