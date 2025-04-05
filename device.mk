@@ -6,9 +6,14 @@
 # AAPT
 PRODUCT_AAPT_PREF_CONFIG := xhdpi
 
+# Lights
+PRODUCT_PACKAGES += \
+    android.hardware.light-service.lineage
+
 # Overlay
 PRODUCT_PACKAGES += \
     Frameworks-RGDDS-Overlay \
+    LineageSDK-RGDDS-Overlay \
     LineageSettings-RGDDS-Overlay
 
 $(call inherit-product, hardware/anbernic/overlay/dualscreen/dualscreen.mk)
