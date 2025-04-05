@@ -3,9 +3,14 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Lights
+PRODUCT_PACKAGES += \
+    android.hardware.light-service.lineage
+
 # Overlay
 PRODUCT_PACKAGES += \
-    Frameworks-RGDDS-Overlay
+    Frameworks-RGDDS-Overlay \
+    LineageSDK-RGDDS-Overlay
 
 $(call inherit-product, hardware/anbernic/overlay/dualscreen/dualscreen.mk)
 
