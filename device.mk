@@ -3,6 +3,13 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Overlay
+PRODUCT_PACKAGES += \
+    Frameworks-RGDDS-Overlay \
+    LineageSettings-RGDDS-Overlay
+
+$(call inherit-product, hardware/anbernic/overlay/dualscreen/dualscreen.mk)
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
