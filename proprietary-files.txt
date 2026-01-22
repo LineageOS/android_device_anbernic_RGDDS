@@ -1,0 +1,9 @@
+## All proprietary files from this list, unless pinned and noted otherwise, are
+## from builde.20261201.220502
+
+# Audio firmware
+vendor/firmware/aw883xx_acf.bin
+
+# Display calibration data
+vendor/etc/display/qdcm_calib_data_nv3051f_720x1200_video_mode_dsi_panel_2lane.json
+vendor/etc/display/qdcm_calib_data_nv3051f_sec_720x960_video_mode_dsi_panel_2lane.json
