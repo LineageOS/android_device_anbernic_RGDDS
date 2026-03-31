@@ -11,6 +11,9 @@ include device/anbernic/sg6275p-common/BoardConfigCommon.mk
 # Display
 TARGET_SCREEN_DENSITY := 240
 
+# DTBO
+TARGET_MERGE_DTBOS_WILDCARD := *anbernic-rg-dds-overlay*
+
 # Properties
 DEVICE_PROPERTIES_PATH := $(DEVICE_PATH)/properties
 TARGET_VENDOR_PROP += $(DEVICE_PROPERTIES_PATH)/vendor.prop
