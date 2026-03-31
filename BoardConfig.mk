@@ -8,6 +8,9 @@ DEVICE_PATH := device/anbernic/RGDDS
 # Include the common OEM chipset BoardConfig.
 include device/anbernic/sg6275p-common/BoardConfigCommon.mk
 
+# DTBO
+TARGET_MERGE_DTBOS_WILDCARD := *anbernic-rg-dds-overlay*
+
 # Properties
 DEVICE_PROPERTIES_PATH := $(DEVICE_PATH)/properties
 TARGET_VENDOR_PROP += $(DEVICE_PROPERTIES_PATH)/vendor.prop
