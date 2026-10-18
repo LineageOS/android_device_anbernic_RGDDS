@@ -3,6 +3,19 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Display
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/display/display_settings.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display_settings.xml \
+    $(LOCAL_PATH)/configs/display/device_state_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/devicestate/device_state_configuration.xml \
+    $(LOCAL_PATH)/configs/display/display_id_4630947136022936452.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947136022936452.xml \
+    $(LOCAL_PATH)/configs/display/display_id_4630947208275769219.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947208275769219.xml \
+    $(LOCAL_PATH)/configs/display/display_layout_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_layout_configuration.xml
+
+# IDC
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/idc/fts_ts.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/fts_ts.idc \
+    $(LOCAL_PATH)/configs/idc/fts_ts_secondary.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/fts_ts_secondary.idc
+
 # Lights
 PRODUCT_PACKAGES += \
     android.hardware.light-service.lineage
